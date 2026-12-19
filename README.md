@@ -1,27 +1,23 @@
-<h1 align="center">Cao Rui · Cruise</h1>
-<p align="center"><strong>Rail operations in Singapore &nbsp; / &nbsp; Engineering &nbsp; / &nbsp; Data analysis</strong></p>
+# Cao Rui · Cruise
 
-I work in rail operations in Singapore and studied New Energy Vehicle Engineering at Xihua University. My first autonomous rover taught me to look closely at the gap between a plan and a measurement. It could reach its waypoints, yet the recorded path showed where it drifted on turns.
+I work in rail operations in Singapore and hold a degree in New Energy Vehicle Engineering. I’m interested in how engineers use data to spot problems that a simple pass or fail can hide.
 
-That habit carries over to my financial software. I like building tools that make it easy to check where a number came from and what might be missing.
+My first autonomous rover reached its waypoints and returned on its own. On turns, though, it drifted farther from the planned route. That’s the part of the field test I found most interesting.
 
-## Selected work
+## Selected projects
 
-### [Company research with OpenBB ↗](https://github.com/CruiseCao13/openbb-company-research-tool)
-`Python` · `Rust` · `Financial analysis`
+### [PX4 autonomous ground vehicle](https://github.com/CruiseCao13/PX4-Autonomous-Ground-Vehicle)
 
-How much risk came with a higher return? I built a reporting tool that aligns trading dates, checks inputs and compares companies against a benchmark. In [one comparison](https://github.com/CruiseCao13/openbb-company-research-tool/tree/HEAD/examples/sample_reports), Apple beat SPY from January 2023 to May 2026, but its maximum drawdown reached **33%** versus **19%** for SPY.
+I built and tested a rover with Ackermann steering and a Pixhawk 6C controller. Across five test locations, I measured **1–2 metres of GNSS positioning error**. The project archive documents the hardware, the waypoint tests and the steering issues I observed in the field.
 
-### [Aurum ↗](https://github.com/CruiseCao13/aurum)
-`Personal finance` · `Data reconciliation`
+### [Aurum](https://github.com/CruiseCao13/aurum)
 
-Moving money between two accounts can look like both income and spending. Aurum matches transfers across statements, flags uncertain matches for review and tracks net worth across currencies.
+A transfer between my own accounts can show up as both spending and income. I built Aurum to match the two entries and flag uncertain cases for review. The demo uses synthetic records so you can follow a transaction from import to account balance.
 
-### [Autonomous ground vehicle ↗](https://github.com/CruiseCao13/PX4-Autonomous-Ground-Vehicle)
-`PX4` · `Pixhawk 6C` · `QGroundControl`
+### [Company research with OpenBB](https://github.com/CruiseCao13/openbb-company-research-tool)
 
-I built and field-tested a rover with waypoint navigation and automatic return. At five test locations, positioning error was approximately **1–2 metres**. The archive documents the hardware, control system and field tests.
+I built a tool that turns financial data into a first draft of a company research memo. Python collects the source data. Rust coordinates report generation and validation, keeping the original inputs available so I can check the claims in the draft.
 
----
+## What I’m learning
 
-**Currently learning** &nbsp; Probability, statistical inference and Python for data analysis.
+I’m studying probability and statistical inference, practising data analysis in Python and R, and exploring how to distinguish early signs of equipment failure from normal variation.
