@@ -1,24 +1,11 @@
-<h1 align="center">Cruise</h1>
-<p align="center">Autonomous Systems &nbsp; · &nbsp; Applied Statistics &nbsp; · &nbsp; Financial Software</p>
+# Cruise
 
-I build machines that follow instructions and software that helps me question the results.
+I’m working on [Aurum](https://github.com/CruiseCao13/aurum), a personal finance app I started because I got tired of updating spreadsheets by hand.
 
-The question I keep coming back to is simple. **What would tell me I’m wrong?** Sometimes it’s a rover drifting wide on a turn. Sometimes it’s a bank transfer counted twice, or a confident sentence in a research memo that the numbers don’t support.
+One surprisingly fiddly part is figuring out when two transactions are actually the same transfer. Aurum pairs them up across accounts and lets me review the ones it’s unsure about.
 
-## Selected projects
+## A couple of other projects
 
-### [PX4 Autonomous Rover](https://github.com/CruiseCao13/PX4-Autonomous-Ground-Vehicle)
+[**PX4 rover**](https://github.com/CruiseCao13/PX4-Autonomous-Ground-Vehicle) · I built a small rover that could follow a route and drive itself back. It tended to swing wide on turns. I’ve put the photos, diagrams and field test results in the repo.
 
-I built and field-tested a rover with Ackermann steering and a Pixhawk 6C controller. It reached its waypoints and returned autonomously. The recorded route revealed wider deviations on turns. Across five test locations, GNSS positioning error was approximately **1–2 metres**.
-
-### [Aurum](https://github.com/CruiseCao13/aurum)
-
-One transfer, two bank statements. Aurum matches both sides of the transaction so moving money between accounts doesn’t inflate income or spending. It leaves uncertain matches open for review.
-
-### [OpenBB Company Research](https://github.com/CruiseCao13/openbb-company-research-tool)
-
-I built a research tool that keeps the evidence alongside each AI-generated memo. Python collects the financial data. Rust coordinates report generation and validation so I can trace a claim back to the original figures.
-
----
-
-**Currently exploring** &nbsp; How much evidence does it take to distinguish a real change in a system from ordinary variation?
+[**Company research with OpenBB**](https://github.com/CruiseCao13/openbb-company-research-tool) · I use this to get a first look at a company’s financials. It saves the figures alongside the AI-generated report so I can check them as I read. The data collection runs in Python, and I’ve been moving the reporting code to Rust.
